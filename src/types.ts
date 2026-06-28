@@ -44,3 +44,9 @@ export interface BookingDetails {
   clientEmail: string;
   clientPhone: string;
 }
+
+export interface Booking extends BookingDetails {
+  id: string;
+  createdAt: string;
+  status: 'pendiente' | 'confirmada' | 'cancelada';
+}
