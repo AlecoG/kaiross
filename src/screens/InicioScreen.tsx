@@ -170,25 +170,19 @@ export const InicioScreen: React.FC<InicioScreenProps> = ({
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
                 <div className="space-y-4">
                   <h4 className="font-label text-[#645e52] uppercase tracking-widest text-sm font-bold">Dirección</h4>
-                  <p className="text-base text-[#1a1c19]">Av. de la Elegancia 1234<br />Barrio de las Artes, CABA</p>
+                  <p className="text-base text-[#1a1c19]">Calle 21 / Calle 8 y 10<br />Vedado, La Habana, Cuba</p>
                 </div>
                 <div className="space-y-4">
                   <h4 className="font-label text-[#645e52] uppercase tracking-widest text-sm font-bold">Horarios</h4>
                   <ul className="space-y-2 text-base text-[#444841]">
                     <li className="flex justify-between border-b border-[#c5c8be]/30 pb-2">
-                      <span>Lun - Vie:</span> <span className="font-medium text-[#1a1c19]">09:00 - 20:00</span>
-                    </li>
-                    <li className="flex justify-between border-b border-[#c5c8be]/30 pb-2">
-                      <span>Sábados:</span> <span className="font-medium text-[#1a1c19]">10:00 - 18:00</span>
-                    </li>
-                    <li className="flex justify-between text-[#ba1a1a] font-medium pt-1">
-                      <span>Domingos:</span> <span>Cerrado</span>
+                      <span>Lun - Dom:</span> <span className="font-medium text-[#1a1c19]">10:00 - 22:00</span>
                     </li>
                   </ul>
                 </div>
                 <div className="space-y-4">
                   <h4 className="font-label text-[#645e52] uppercase tracking-widest text-sm font-bold">Teléfono</h4>
-                  <p className="text-base text-[#1a1c19]">+54 11 5555-0192</p>
+                  <p className="text-base text-[#1a1c19]">+53 6312 7785</p>
                 </div>
                 <div className="space-y-4">
                   <h4 className="font-label text-[#645e52] uppercase tracking-widest text-sm font-bold">Email</h4>
@@ -256,7 +250,7 @@ export const InicioScreen: React.FC<InicioScreenProps> = ({
                   <p className="text-[#444841] text-base">Santuario de Grooming</p>
                 </div>
                 <a
-                  href="https://maps.google.com"
+                  href="https://www.google.com/maps?q=23.129365,-82.399263"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 text-[#384532] bg-[#d8e7cc]/60 px-6 py-3 rounded-full font-label text-sm font-bold hover:bg-[#d8e7cc] transition-colors group mt-4"

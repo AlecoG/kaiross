@@ -70,17 +70,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             Catálogo
           </a>
 
-          <a
-            href="#"
-            onClick={(e) => handleLinkClick(e, 'admin')}
-            className={`font-label text-[14px] uppercase tracking-widest transition-colors duration-300 ${
-              currentScreen === 'admin'
-                ? 'text-[#645e52] font-bold border-b-2 border-[#645e52] pb-1'
-                : 'text-[#444841] hover:text-[#384532]'
-            }`}
-          >
-            Administración
-          </a>
         </div>
 
         {/* Action Controls */}
@@ -146,15 +135,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             }`}
           >
             Catálogo
-          </a>
-          <a
-            href="#"
-            onClick={(e) => handleLinkClick(e, 'admin')}
-            className={`block font-label text-[16px] uppercase tracking-widest py-2 ${
-              currentScreen === 'admin' ? 'text-[#645e52] font-bold' : 'text-[#444841]'
-            }`}
-          >
-            Administración
           </a>
         </div>
       )}

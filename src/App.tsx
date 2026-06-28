@@ -14,8 +14,22 @@ interface CartItem {
   quantity: number;
 }
 
+function screenFromHash(hash: string): ScreenType {
+  if (hash === '#/admin') return 'admin';
+  if (hash === '#/catalogo') return 'catalogo';
+  return 'inicio';
+}
+
+function hashFromScreen(screen: ScreenType): string {
+  if (screen === 'admin') return '#/admin';
+  if (screen === 'catalogo') return '#/catalogo';
+  return '#/';
+}
+
 export function App() {
-  const [currentScreen, setCurrentScreen] = useState<ScreenType>('inicio');
+  const [currentScreen, setCurrentScreen] = useState<ScreenType>(
+    () => screenFromHash(window.location.hash)
+  );
   const [services, setServices] = useState<ServiceItem[]>(initialServices);
   const [products, setProducts] = useState<ProductItem[]>(initialProducts);
   const [stats, setStats] = useState<StatItem[]>(initialStats);
@@ -26,15 +40,20 @@ export function App() {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [noticeMsg, setNoticeMsg] = useState<string | null>(null);
 
-  // Scroll to top or anchor on screen change
+  // Sync screen state when browser back/forward is used
+  useEffect(() => {
+    const onHashChange = () => setCurrentScreen(screenFromHash(window.location.hash));
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
   const handleNavigate = (screen: ScreenType, anchor?: string) => {
+    window.location.hash = hashFromScreen(screen);
     setCurrentScreen(screen);
     if (anchor) {
       setTimeout(() => {
         const el = document.querySelector(anchor);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth' });
-        }
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
       }, 50);
     } else {
       window.scrollTo(0, 0);

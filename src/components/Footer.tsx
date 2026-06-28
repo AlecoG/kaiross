@@ -42,20 +42,22 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 Catálogo
               </a>
             </li>
-            <li>
-              <a href="#" onClick={(e) => handleNav(e, 'admin')} className="text-[#f1f1ec]/70 hover:text-[#d8e7cc] transition-all font-body text-[16px]">
-                Administración
-              </a>
-            </li>
           </ul>
         </div>
 
         <div>
           <h4 className="font-label text-[14px] uppercase tracking-widest text-[#d8e7cc] mb-6">Social</h4>
           <ul className="space-y-4">
-            <li><a href="#" onClick={(e) => e.preventDefault()} className="text-[#f1f1ec]/70 hover:text-[#d8e7cc] transition-all font-body text-[16px]">Instagram</a></li>
-            <li><a href="#" onClick={(e) => e.preventDefault()} className="text-[#f1f1ec]/70 hover:text-[#d8e7cc] transition-all font-body text-[16px]">Facebook</a></li>
-            <li><a href="#" onClick={(e) => e.preventDefault()} className="text-[#f1f1ec]/70 hover:text-[#d8e7cc] transition-all font-body text-[16px]">Twitter</a></li>
+            <li>
+              <a
+                href="https://www.instagram.com/kairos.lab_?igsh=MWhvdDVtOWV4bHZxZg=="
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#f1f1ec]/70 hover:text-[#d8e7cc] transition-all font-body text-[16px]"
+              >
+                Instagram
+              </a>
+            </li>
           </ul>
         </div>
 
