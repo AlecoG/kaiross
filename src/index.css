@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-label: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body-lg: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body-md: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-label-md: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display-lg: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-headline-lg: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-headline-lg-mobile: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-headline-md: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+
+  --color-on-surface-variant: #444841;
+  --color-secondary: #645e52;
+  --color-outline-variant: #c5c8be;
+  --color-primary-fixed: #d8e7cc;
+  --color-secondary-fixed-dim: #cec5b7;
+  --color-tertiary-fixed: #dce6ce;
+  --color-secondary-fixed: #ebe1d2;
+  --color-error: #ba1a1a;
+  --color-inverse-primary: #bccbb1;
+  --color-primary-container: #4f5d48;
+  --color-surface: #fafaf4;
+  --color-on-tertiary-container: #c9d4bc;
+  --color-on-secondary: #ffffff;
+  --color-primary-fixed-dim: #bccbb1;
+  --color-on-secondary-fixed: #1f1b12;
+  --color-inverse-on-surface: #f1f1ec;
+  --color-on-tertiary-fixed: #161e0f;
+  --color-secondary-container: #e8dfcf;
+  --color-surface-dim: #dadad5;
+  --color-surface-container-high: #e8e8e3;
+  --color-on-error-container: #93000a;
+  --color-inverse-surface: #2f312e;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #eeeee9;
+  --color-on-surface: #1a1c19;
+  --color-surface-variant: #e3e3de;
+  --color-primary: #384532;
+  --color-tertiary: #3b4433;
+  --color-on-secondary-fixed-variant: #4c463b;
+  --color-on-background: #1a1c19;
+  --color-on-tertiary: #ffffff;
+  --color-on-error: #ffffff;
+  --color-outline: #757870;
+  --color-on-tertiary-fixed-variant: #404a38;
+  --color-error-container: #ffdad6;
+  --color-on-primary-container: #c5d5bb;
+  --color-tertiary-container: #525c49;
+  --color-background: #fafaf4;
+  --color-surface-tint: #54624d;
+  --color-tertiary-fixed-dim: #c0cab3;
+  --color-surface-bright: #fafaf4;
+  --color-on-secondary-container: #686256;
+  --color-surface-container-low: #f4f4ee;
+  --color-on-primary-fixed-variant: #3d4b37;
+  --color-on-primary: #ffffff;
+  --color-on-primary-fixed: #121f0e;
+  --color-surface-container-highest: #e3e3de;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  transition: all 0.3s ease;
+}
+
+.hover-lift {
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+}
+
+.gold-border-focus:focus {
+  outline: none;
+  border-bottom-color: #384532;
+}
+
+.pattern-bg {
+  background-image: radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.1) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+
+.pattern-bg-dark {
+  background-image: radial-gradient(circle at 2px 2px, rgba(56, 69, 50, 0.08) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+
+.custom-shadow {
+  box-shadow: 0 8px 32px rgba(79, 93, 72, 0.08);
+}
+
+.transition-slow {
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+

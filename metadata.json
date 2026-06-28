@@ -1,0 +1,6 @@
+{
+  "name": "Kairos Barber Studio",
+  "description": "Estudio de barbería premium con reserva de turnos, catálogo de productos y panel de administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
